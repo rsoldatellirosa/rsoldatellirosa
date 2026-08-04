@@ -3,6 +3,8 @@
 **Sócio & Head de Infraestrutura** na Hapolo Soluções Digitais · **Professor de Tecnologia** no Colégio Mutirão de São Marcos
 📍 São Marcos, RS — Brasil
 
+**[→ Portfólio com estudos de caso](https://rsoldatellirosa.github.io/)** · PT/EN
+
 ---
 
 ## Sobre
@@ -55,6 +57,7 @@ Em paralelo, ensino tecnologia para 4 turmas do ensino fundamental, com currícu
 
 | Projeto | O que faz |
 |---|---|
+| [**infra-monitors**](https://github.com/rsoldatellirosa/infra-monitors) | Três monitores com alerta no Slack — disco via Zabbix, disco via SSH e filas do RabbitMQ. Threshold, delay, cooldown e mensagem de recuperação · `Python` `Zabbix` `RabbitMQ` |
 | [**script-limpa-logs**](https://github.com/rsoldatellirosa/script-limpa-logs) | Limpeza automatizada de logs em múltiplos servidores Linux via SFTP · `Python` `paramiko` |
 | [**script-confere-hd-trello**](https://github.com/rsoldatellirosa/script-confere-hd-trello) | Monitora uso de disco via SSH e atualiza um checklist no Trello · `Python` `paramiko` |
 | [**script-manutencao-semanal-pc**](https://github.com/rsoldatellirosa/script-manutencao-semanal-pc) | Rotina semanal de manutenção do Windows: limpeza, updates e verificação · `PowerShell` |
@@ -71,6 +74,7 @@ Em paralelo, ensino tecnologia para 4 turmas do ensino fundamental, com currícu
 |---|---|
 | [**album-copa-2026**](https://github.com/rsoldatellirosa/album-copa-2026) | Catálogo de figurinhas da Copa 2026 — tenho, faltam e repetidas · [ver online](https://album-copa-2026-pi.vercel.app) · `Next.js` `Supabase` `PWA` |
 | [**tv-tracker**](https://github.com/rsoldatellirosa/tv-tracker) | Tracker de séries e animes, criado depois do fim do TV Time · `Next.js` `Supabase` `TMDB API` |
+| [**controle-financeiro**](https://github.com/rsoldatellirosa/controle-financeiro) | Dashboard de gastos em Apps Script — sem chave de API no cliente e sem planilha pública · `Apps Script` `Chart.js` |
 
 ### Educação
 
