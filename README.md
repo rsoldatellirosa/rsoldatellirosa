@@ -72,6 +72,7 @@ Em paralelo, ensino tecnologia para 4 turmas do ensino fundamental, com currícu
 
 | Projeto | O que faz |
 |---|---|
+| [**Aulia**](https://aulia.app.br) | Meu SaaS de planejamento de aulas, de professor para professor. No ar, com app Android na Play Store e plano pago. Nasceu do meu próprio problema: a mesma aula espalhada em três lugares · `Next.js` `React` `Supabase` `Mercado Pago` `Claude API` |
 | [**album-copa-2026**](https://github.com/rsoldatellirosa/album-copa-2026) | Catálogo de figurinhas da Copa 2026 — tenho, faltam e repetidas · [ver online](https://album-copa-2026-pi.vercel.app) · `Next.js` `Supabase` `PWA` |
 | [**tv-tracker**](https://github.com/rsoldatellirosa/tv-tracker) | Tracker de séries e animes, criado depois do fim do TV Time · `Next.js` `Supabase` `TMDB API` |
 | [**controle-financeiro**](https://github.com/rsoldatellirosa/controle-financeiro) | Dashboard de gastos em Apps Script — sem chave de API no cliente e sem planilha pública · `Apps Script` `Chart.js` |
