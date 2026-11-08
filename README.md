@@ -46,8 +46,47 @@ Oriento turmas de 8º e 9º ano na criação de aplicativos. Os grupos escolhem 
 - [Controle Financeiro](https://github.com/rsoldatellirosa/controle-financeiro). Painel em Apps Script que lê uma planilha privada.
 - [Código do portfólio](https://github.com/rsoldatellirosa/rsoldatellirosa.github.io). Site bilíngue no GitHub Pages, com validação de links e geração de rascunhos após a publicação.
 
-## Ferramentas do dia a dia
+## Stack do dia a dia
 
-Linux, DigitalOcean, Docker, MySQL, RabbitMQ, Zabbix, Grafana, Python e GitHub Actions. No Aulia, uso Next.js, TypeScript e Supabase.
+**Infraestrutura & Cloud**
 
-[Ver a stack completa](https://rsoldatellirosa.github.io/stack.html) · [E-mail](mailto:rsoldatellirosa@gmail.com)
+![Linux](https://img.shields.io/badge/Linux-Ubuntu-E95420?logo=ubuntu&logoColor=white)
+![DigitalOcean](https://img.shields.io/badge/DigitalOcean-0080FF?logo=digitalocean&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
+![Nginx](https://img.shields.io/badge/Load%20Balancing-009639?logo=nginx&logoColor=white)
+
+**Dados & Mensageria**
+
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?logo=mysql&logoColor=white)
+![RabbitMQ](https://img.shields.io/badge/RabbitMQ-FF6600?logo=rabbitmq&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?logo=redis&logoColor=white)
+
+**Observabilidade**
+
+![Zabbix](https://img.shields.io/badge/Zabbix-D40000?logo=zabbix&logoColor=white)
+![Grafana](https://img.shields.io/badge/Grafana-F46800?logo=grafana&logoColor=white)
+
+**Automação & Desenvolvimento**
+
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash-4EAA25?logo=gnubash&logoColor=white)
+![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?logo=powershell&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?logo=githubactions&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-000000?logo=nextdotjs&logoColor=white)
+![React](https://img.shields.io/badge/React-61DAFB?logo=react&logoColor=black)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-06B6D4?logo=tailwindcss&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?logo=supabase&logoColor=white)
+
+**Produto & Publicação**
+
+![Mercado Pago](https://img.shields.io/badge/Mercado%20Pago-00B1EA?logo=mercadopago&logoColor=white)
+![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?logo=cloudflare&logoColor=white)
+![Google Play](https://img.shields.io/badge/Google%20Play-414141?logo=googleplay&logoColor=white)
+
+[Ver a stack completa](https://rsoldatellirosa.github.io/stack.html)
+
+## Contato
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-rodrigo--soldatelli--da--rosa-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rodrigo-soldatelli-da-rosa/)
+[![Gmail](https://img.shields.io/badge/Email-rsoldatellirosa@gmail.com-EA4335?logo=gmail&logoColor=white)](mailto:rsoldatellirosa@gmail.com)
